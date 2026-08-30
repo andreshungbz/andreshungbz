@@ -15,6 +15,6 @@ Welcome to my profile! Repositories include personal projects, school projects, 
 
 I started learning how to code around September 2022! Recording coding statistics since June 2023.
 
-[![Andres's Wakatime stats](https://github-readme-stats-ah.vercel.app/api/wakatime?username=andreshungbz&layout=compact&theme=github_dark&langs_count=8)](https://wakatime.com/@andreshungbz)
+[![Andres's Wakatime stats](https://github-readme-stats-ah.vercel.app/api/wakatime?username=andreshungbz&layout=compact&theme=github_dark&langs_count=10)](https://wakatime.com/@andreshungbz)
 
 [![wakatime](https://wakatime.com/badge/user/fd2efa3d-2cee-464a-a7da-5c1474bda290.svg)](https://wakatime.com/@fd2efa3d-2cee-464a-a7da-5c1474bda290)
