@@ -1,6 +1,6 @@
 # Howdy!
 
-Welcome to my profile! Repositories include personal projects, school projects, and other miscellaneous things. It's basically a repertoire of my coding journey. Contact links are in the sidebar.
+Welcome to my profile! Repositories include personal projects, school projects, and other miscellaneous things.
 
 ## Shenanigans
 
@@ -11,9 +11,7 @@ Welcome to my profile! Repositories include personal projects, school projects, 
 - Recently playing [Cobalt Core](https://store.steampowered.com/app/2179850/Cobalt_Core/).
 - 4th-year Bachelor's student in Information Technology at the University of Belize.
 
-## Coding Stats
-
-Since June 2023!
+## Coding Statistics (since June 2023)
 
 [![Andres's Wakatime stats](https://github-readme-stats-ah.vercel.app/api/wakatime?username=andreshungbz&layout=compact&theme=github_dark&langs_count=10)](https://wakatime.com/@andreshungbz)
 
